@@ -682,6 +682,8 @@
   var ARKUIX_CARDS = [
     { id: 'metroandroid', alias: ARKUIX_GROUP_ALIAS, name: '轨交查询指南 Android 版', kind: 'android' },
     { id: 'metroios', alias: ARKUIX_GROUP_ALIAS, name: '轨交查询指南 iOS 版', kind: 'ios' },
+    { id: 'metroh5', alias: ARKUIX_GROUP_ALIAS, name: '轨交查询指南 H5 版', kind: 'h5' },
+    { id: 'metrosite', alias: ARKUIX_GROUP_ALIAS, name: '轨交查询指南 官网', kind: 'site' },
     { id: 'metrohistory', alias: ARKUIX_GROUP_ALIAS, name: '轨交查询指南 ArkUI-X 历史更新公告', kind: 'ios-history' }
   ];
 
@@ -763,6 +765,37 @@
     return html;
   }
 
+  function renderH5Card() {
+    var html = '<div class="app-card">';
+    html += '<div class="app-header">';
+    html += '<img class="app-icon" src="images/metro.png" alt="轨交查询指南">';
+    html += '<div class="app-info">';
+    html += '<div class="app-name">轨交查询指南 H5 版</div>';
+    html += '<div class="update-meta">网页版 · 2026-11-17</div>';
+    html += '</div></div>';
+    html += '<div class="app-links" style="margin-top:14px;">';
+    html += '<a class="platform-btn" href="https://metro.rx.hnyqwq.cn" target="_blank" rel="noopener noreferrer">🌐 打开网页版</a>';
+    html += '</div>';
+    html += '<div class="update-meta" style="margin-top:8px;">无需安装，浏览器打开即用</div>';
+    html += '</div>';
+    return html;
+  }
+
+  function renderSiteCard() {
+    var html = '<div class="app-card">';
+    html += '<div class="app-header">';
+    html += '<img class="app-icon" src="images/metro.png" alt="轨交查询指南">';
+    html += '<div class="app-info">';
+    html += '<div class="app-name">轨交查询指南 官网</div>';
+    html += '<div class="update-meta">官方网站</div>';
+    html += '</div></div>';
+    html += '<div class="app-links" style="margin-top:14px;">';
+    html += '<a class="platform-btn" href="https://metro.hnyqwq.cn" target="_blank" rel="noopener noreferrer">🌐 访问官网</a>';
+    html += '</div>';
+    html += '</div>';
+    return html;
+  }
+
   function renderIosHistoryCard(olderNotes) {
     if (!olderNotes.length) return '';
     var html = '<div class="app-card">';
@@ -820,6 +853,8 @@
         for (var i = 0; i < cards.length; i++) {
           if (cards[i].kind === 'android') html += renderAndroidCard(v, current, null, pkgs);
           else if (cards[i].kind === 'ios') html += renderIosCard(iosInfo);
+          else if (cards[i].kind === 'h5') html += renderH5Card();
+          else if (cards[i].kind === 'site') html += renderSiteCard();
           else html += renderIosHistoryCard(olderLines);
         }
         container.innerHTML = html || '<div class="empty-tip">暂无 ArkUI-X 版本信息</div>';
