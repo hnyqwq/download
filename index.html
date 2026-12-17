@@ -626,7 +626,7 @@
       hasContent = true;
 
       html += '<div class="app-card">';
-      html += '<button class="share-btn" title="复制分享链接" onclick="copyAppLink(\'' + app.id + '\', \'' + type + '\')"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>';
+      html += shareBtnHtml(app.id, type);
       html += '<div class="app-header">';
       html += '<img class="app-icon" src="' + app.icon + '" alt="' + app.name + '">';
       html += '<div class="app-info">';
@@ -663,6 +663,11 @@
 
   var SHARE_ICON_COPIED = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
   var SHARE_ICON_LINK = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+
+  // 卡片右上角分享按钮：复制 https://域名/?app=<id>[&tab=<tab>]
+  function shareBtnHtml(appId, tab) {
+    return '<button class="share-btn" title="复制分享链接" onclick="copyAppLink(\'' + appId + '\', \'' + tab + '\')">' + SHARE_ICON_LINK + '</button>';
+  }
 
   // 复制卡片分享链接：https://域名/?app=<id>（测试版 Tab 附加 &tab=beta）
   function copyAppLink(appId, type) {
@@ -792,6 +797,7 @@
 
   function renderAndroidCard(v, current, latestNotes, pkgs) {
     var html = '<div class="app-card">';
+    html += shareBtnHtml('metro', 'android');
     html += '<div class="app-header">';
     html += '<img class="app-icon" src="images/metro.png" alt="轨交查询指南">';
     html += '<div class="app-info">';
@@ -830,6 +836,7 @@
 
   function renderIosCard(v) {
     var html = '<div class="app-card">';
+    html += shareBtnHtml('metro', 'android');
     html += '<div class="app-header">';
     html += '<img class="app-icon" src="images/metro.png" alt="轨交查询指南">';
     html += '<div class="app-info">';
@@ -853,6 +860,7 @@
 
   function renderH5Card() {
     var html = '<div class="app-card">';
+    html += shareBtnHtml('metro', 'android');
     html += '<div class="app-header">';
     html += '<img class="app-icon" src="images/metro.png" alt="轨交查询指南">';
     html += '<div class="app-info">';
@@ -869,6 +877,7 @@
 
   function renderSiteCard() {
     var html = '<div class="app-card">';
+    html += shareBtnHtml('metro', 'android');
     html += '<div class="app-header">';
     html += '<img class="app-icon" src="images/metro.png" alt="轨交查询指南">';
     html += '<div class="app-info">';
@@ -885,6 +894,7 @@
   function renderIosHistoryCard(olderNotes) {
     if (!olderNotes.length) return '';
     var html = '<div class="app-card">';
+    html += shareBtnHtml('metro', 'android');
     html += '<div class="app-header">';
     html += '<img class="app-icon" src="images/metro.png" alt="轨交查询指南">';
     html += '<div class="app-info">';
