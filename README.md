@@ -13,7 +13,7 @@ hnyqwq 应用下载页面，用于展示各 HarmonyOS APP 的正式版、测试�
 | 轨交查询指南 | 应用 | [华为应用市场](https://appgallery.huawei.com/app/detail?id=yylx.hnyqwq.metro) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/4uQpMlTjyh5) | [GitHub](https://github.com/hnyqwq/metro) \| [Gitee](https://gitee.com/hnyqwq/metro) \| [GitCode](https://gitcode.com/hnyqwq/metro)（私密） |
 | 星河通行证 | 应用 | [华为应用市场](https://appgallery.huawei.com/app/detail?id=yylx.hny.video) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/9XE8nUx2ntl) | [GitHub](https://github.com/hnyqwq/hny) \| [Gitee](https://gitee.com/hnyqwq/hny) \| [GitCode](https://gitcode.com/hnyqwq/hny)（私密） |
 | 星河排班 | 应用 | [华为应用市场](https://gitee.com/link?target=https%3A%2F%2Fappgallery.huawei.com%2Fapp%2Fdetail%3Fid%3Dyylx.hnyqwq.paiban) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/7hD22mHWhmq) | [GitHub](https://github.com/hnyqwq/paiban) \| [Gitee](https://gitee.com/hnyqwq/paiban) \| [GitCode](https://gitcode.com/hnyqwq/paiban) |
-| 哈希盒 HashBox | 应用 | [华为应用市场](https://appgallery.huawei.com/app/detail?id=yylx.hnyqwq.hashbox) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/3M3oXzZmpX5) | [GitHub](https://github.com/hnyqwq/hashbox) \| [Gitee](https://gitee.com/hnyqwq/hashbox) \| [GitCode](https://gitcode.com/hnyqwq/hashbox) |
+| 哈希盒 | 应用 | [华为应用市场](https://appgallery.huawei.com/app/detail?id=yylx.hnyqwq.hashbox) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/3M3oXzZmpX5) | [GitHub](https://github.com/hnyqwq/hashbox) \| [Gitee](https://gitee.com/hnyqwq/hashbox) \| [GitCode](https://gitcode.com/hnyqwq/hashbox) |
 | 星河星语 | 应用 | [华为应用市场](https://appgallery.huawei.com/app/detail?id=yylx.hnyqwq.dfaudio) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/2f58MStE0jz) | [GitHub](https://github.com/hnyqwq/dfaudio) \| [Gitee](https://gitee.com/hnyqwq/dfaudio) \| [GitCode](https://gitcode.com/hnyqwq/dfaudio) |
 | 星河工具盒（元服务） | 元服务 | [华为服务卡片](https://hoas.drcn.agconnect.link/64123a730cb7096cf75db24172be02da2aa5062c792c3007ecf62e9219bd55d1) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/2jZdmurLRvv) | [GitHub](https://github.com/hnyqwq/XHTByfw) \| [Gitee](https://gitee.com/hnyqwq/XHTByfw) \| [GitCode](https://gitcode.com/hnyqwq/XHTByfw) |
 | 云影工具屋（元服务） | 元服务 | [华为服务卡片](https://hoas.drcn.agconnect.link/d499b2ab6cce532a602a2d55a93d66b3a3c371573bc3251790e81b84481f2309) | [AppTest 邀请测试](https://appgallery.huawei.com/apptest/52fRvA7p5Ow) | [GitHub](https://github.com/hnyqwq/videoyfw) \| [Gitee](https://gitee.com/hnyqwq/videoyfw) \| [GitCode](https://gitcode.com/hnyqwq/videoyfw) |
@@ -239,9 +239,12 @@ ArkUI-X 版 Tab 的卡片以组为单位置顶：`安卓`、`ios`、`history`、
 | `video.png`      | 云影工具屋图标         |
 | `metro.png`      | 轨交查询指南图标        |
 | `hny.png`        | 星河通行证图标         |
+| `paiban.png`     | 星河排班图标          |
+| `hashbox.png`    | 哈希盒图标           |
+| `dfaudio.png`    | 星河星语图标          |
 | `XHTByfw.png`    | 星河工具盒（元服务）图标    |
-| `metroyfw.png`   | 轨交查询指南（元服务）图标   |
 | `videoyfw.png`   | 云影工具屋（元服务）图标    |
+| `metroyfw.png`   | 轨交查询指南（元服务）图标   |
 | `hnyyfw.png`     | 星河通行证（元服务）图标    |
 | `AppGallery.png` | AppGallery 平台图标 |
 | `AppTest.png`    | AppTest 平台图标    |
